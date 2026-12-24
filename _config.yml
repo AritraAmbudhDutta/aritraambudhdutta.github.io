@@ -1,0 +1,9 @@
+title: Aritra Ambudh Dutta
+url: https://aritraambudhdutta.github.io
+timezone: Asia/Kolkata
+permalink: /blogs/:title/
+markdown: kramdown
+exclude: [README.md, drafts]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

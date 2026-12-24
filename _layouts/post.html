@@ -1,0 +1,9 @@
+---
+layout: blog
+---
+<article>
+  <a class="back" href="/blogs/">← All posts</a>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %b %Y" }}</time> · {{ content | strip_html | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
+  <div class="prose">{{ content }}</div>
+</article>
