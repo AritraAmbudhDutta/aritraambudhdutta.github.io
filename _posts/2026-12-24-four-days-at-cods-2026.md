@@ -1,7 +1,6 @@
 ---
 title: "Four Days at CODS 2026"
-summary: My first ML research conference, a sign language poster, and a stepwell on the last day.
-tags: [Conference, Sign Language, VLMs]
+summary: Notes from my first ML research conference, held at DAU, Gandhinagar.
 ---
 
 From December 13 to 16, I was at [Dhirubhai Ambani University](https://www.daiict.ac.in/) in Gandhinagar for [CODS 2026](https://ikdd.acm.org/cods-2026/) (the 14th ACM IKDD International Conference on Data Science, organized by IKDD).
