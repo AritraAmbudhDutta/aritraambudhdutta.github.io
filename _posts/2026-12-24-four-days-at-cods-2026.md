@@ -115,4 +115,4 @@ My favorite part of the trip happened off the conference schedule. I had been ta
 
 Thanks to the CODS 2026 organizers, IKDD (ACM India), and Dhirubhai Ambani University for the Student Travel Grant, and for the accommodation and hospitality across all four days.
 
-If we met at CODS, or if you work on VLMs or sign language translation, feel free to reach out.
+If we met at CODS, or if you work on VLMs or sign language translation, feel free to [reach out](mailto:aritraambudhdutta@gmail.com).
