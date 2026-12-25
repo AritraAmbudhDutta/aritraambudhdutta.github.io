@@ -37,7 +37,7 @@ At a poster board, someone stops in front of your plots, asks a direct question 
 
 ## A Bit About the Work
 
-Our poster from [Exploration Lab](https://exploration-lab.github.io/), IIT Kanpur was titled *"Do VLMs Understand Sign Language?"*. This was joint work with Sanjeet Singh and [Prof. Ashutosh Modi](https://ashutosh-modi.github.io/).
+Our poster from [Exploration Lab](https://exploration-lab.github.io/), IIT Kanpur was titled *"Do VLMs Understand Sign Language?"*. This was joint work with [Sanjeet Singh](https://www.linkedin.com/in/sanjeetiitk/) and [Prof. Ashutosh Modi](https://ashutosh-modi.github.io/).
 
 The question we started with is straightforward: general-purpose Vision-Language Models are now decent at visual QA and short video captions, so what happens if you adapt them for continuous sign language translation?
 
